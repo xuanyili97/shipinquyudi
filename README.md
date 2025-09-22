@@ -1,4 +1,4 @@
-# <p align=center> [CVPR 2025] Semi-Supervised State-Space Model with Dynamic Stacking Filter for Real-World Video Deraining</p>
+
 
 [![paper](https://img.shields.io/badge/CVF-paper-blue.svg)](https://openaccess.thecvf.com/content/CVPR2025/papers/Sun_Semi-Supervised_State-Space_Model_with_Dynamic_Stacking_Filter_for_Real-World_Video_CVPR_2025_paper.pdf)
 [![arxiv](https://img.shields.io/badge/arxiv-paper-red.svg)](https://arxiv.org/abs/2505.16811)
